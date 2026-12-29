@@ -16,7 +16,7 @@ For 13-Line Quran on Android. Recite an ayah and the app opens its page. Or let 
 - It is a beta. It can mishear you, and it doesn't hear every mistake. Your teacher does.
 - To get the space back, uninstall the Voice pack. Your marks stay.
 
-This page always has the newest version. Version 1, 29 December 2026.
+This page always has the newest version. Version 2, 29 December 2026.
 
 ---
-<sub>The voice engine is [Tilawa](https://github.com/yazinsai/tilawa) (MIT licence, © yazinsai), run with ONNX Runtime Web (MIT licence, © Microsoft). Its word list comes from the [Tanzil Project](https://tanzil.net) (CC BY 3.0). See the folder "about". File check, SHA-256: `94c50effe550d1682f124204dd522c67b4ca294604d19cb51ca30fa1419e74ae`</sub>
+<sub>The voice engine is [Tilawa](https://github.com/yazinsai/tilawa) (MIT licence, © yazinsai), run with ONNX Runtime Web (MIT licence, © Microsoft). Its word list comes from the [Tanzil Project](https://tanzil.net) (CC BY 3.0). See the folder "about". File check, SHA-256: `7fa846a7d4d0ae3a6d25d9d20b0b8c0f2e03ffbf13570eb4a82309e353642a26`</sub>
