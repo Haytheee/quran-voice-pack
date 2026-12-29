@@ -1,9 +1,9 @@
-# Voice pack for 13-Line Quran (Android)
+# Voice pack
 
 ## [⬇️ Download the Voice pack](https://github.com/Haytheee/quran-voice-pack/raw/main/Quran-Voice-pack.apk)
 **One file, 37 MB. Best on Wi-Fi.**
 
-Recite an ayah and the app opens its page. Or let it listen while you check your hifz.
+For 13-Line Quran on Android. Recite an ayah and the app opens its page. Or let it listen while you check your hifz.
 
 1. **Have the Quran app first:** 13-Line Quran 1.4.1 or newer. The pack does nothing without it.
 2. **Press Download** above and wait for the file.
@@ -19,4 +19,4 @@ Recite an ayah and the app opens its page. Or let it listen while you check your
 This page always has the newest version. Version 1, 29 December 2026.
 
 ---
-<sub>The voice engine is [Tilawa](https://github.com/yazinsai/tilawa) (MIT licence, © yazinsai), run with ONNX Runtime Web (MIT licence, © Microsoft). Its word list comes from the [Tanzil Project](https://tanzil.net) (CC BY 3.0). See ENGINE-LICENSE.txt and ENGINE-NOTICES.md. File check, SHA-256: `94c50effe550d1682f124204dd522c67b4ca294604d19cb51ca30fa1419e74ae`</sub>
+<sub>The voice engine is [Tilawa](https://github.com/yazinsai/tilawa) (MIT licence, © yazinsai), run with ONNX Runtime Web (MIT licence, © Microsoft). Its word list comes from the [Tanzil Project](https://tanzil.net) (CC BY 3.0). See the folder "about". File check, SHA-256: `94c50effe550d1682f124204dd522c67b4ca294604d19cb51ca30fa1419e74ae`</sub>
